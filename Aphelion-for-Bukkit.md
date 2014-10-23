@@ -55,8 +55,6 @@ To register this command, you will need to add `aphelion.registerCommand(MyComma
 ```
 package my.cool.plugin;
 
-package me.hfox.aphelion.bukkit.command;
-
 import me.hfox.aphelion.command.CommandContext;
 import me.hfox.aphelion.exception.CommandException;
 import org.bukkit.Bukkit;
