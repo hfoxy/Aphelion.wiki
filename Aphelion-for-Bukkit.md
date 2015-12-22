@@ -22,7 +22,7 @@ public MyCoolPlugin extends JavaPlugin {
 There are 2 ways to create commands, through static methods and through classes.
 
 ### Static Methods
-```
+```java
 package my.cool.plugin;
 
 import org.bukkit.command.CommandSender;
@@ -52,7 +52,7 @@ To register this command, you will need to add `aphelion.registerCommand(MyComma
 * Can't add "custom" commands without making modifications to the source code
 
 ### Class-based commands
-```
+```java
 package my.cool.plugin;
 
 import me.hfox.aphelion.command.CommandContext;
