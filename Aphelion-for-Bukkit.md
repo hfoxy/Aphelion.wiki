@@ -1,7 +1,7 @@
 ## Setting up the framework
 Setting up Aphelion for Bukkit is quite simple, all you need to do is create a new AphelionBukkit using the plugin instance.
 
-```
+```java
 package my.cool.plugin;
 
 import me.hfox.apehlion.bukkit.AphelionBukkit;
